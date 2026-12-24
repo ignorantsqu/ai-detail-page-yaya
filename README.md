@@ -2,11 +2,17 @@
 
 用于制作电商详情页和产品介绍长图。提供商品实拍、产品资料和风格参考图，Skill 会先拆解参考图，再规划详情页的板块顺序和文案。确认方案后，默认为首图和第一个板块做三版粗稿。选定一版后，延展为完整长图和可编辑 PSD。也可以从已有稿件开始做局部修改。
 
-## 下载完整安装包
+## 下载与字体说明
 
-**[下载 AI.SKILL.yaya.zip（约 113 MB）](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/download/original-zip/AI.SKILL.yaya.zip)**
+**首次安装推荐轻量版 `ai-detail-page-yaya-lite.zip`（约 1.2 MB）。** 轻量版包含完整工作流、审核清单和字体预览，参考图拆解、板块规划和文案可以直接开始。下载请查看 [GitHub Release 的 Assets](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/tag/original-zip)。轻量版和独立字体包正在上传，原始完整包已可下载。
 
-完整 Skill 发布在 [Releases 的 Assets](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/tag/original-zip) 中，请选择 `AI.SKILL.yaya.zip`。其中包含 `SKILL.md`、参考规范、审核清单、字体及其许可证和预览、字体覆盖检查脚本。
+**配套字体是可选的。** 这 18 个字体文件是我自己整理的一些可商用字体，随包附有 OFL 许可文本，主要用于标题和正文排版，以及打开 PSD 时还原原稿字形。
+
+**有常用字体的话，建议直接用自己的。** 排版时把实际要用的 `.otf` 或 `.ttf` 文件随任务上传给 Skill，并注明各自用于标题还是正文。按字体的具体许可确认商用、嵌入和再分发范围。只在本次项目中使用时，按需提供所用字体即可。
+
+如果你想用我整理的字体，本地可将字体包解压后的 `ai-detail-page-yaya/assets/fonts/open/` 复制到已安装 Skill 的 `assets/fonts/` 下。云端任务可按需上传本次使用的字体文件。若 Photoshop 打开 PSD 时提示缺字，可在操作系统安装所需字体后重新打开。
+
+[下载原始完整包（含配套字体，约 113 MB）](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/download/original-zip/AI.SKILL.yaya.zip)
 
 ## 在 Codex 中安装
 
