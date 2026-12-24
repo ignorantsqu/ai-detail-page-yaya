@@ -4,9 +4,9 @@
 
 ## 下载与字体说明
 
-**首次安装推荐轻量版 `ai-detail-page-yaya-lite.zip`（约 1.2 MB）。** 轻量版包含完整工作流、审核清单和字体预览，参考图拆解、板块规划和文案可以直接开始。下载请查看 [GitHub Release 的 Assets](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/tag/original-zip)。轻量版和独立字体包正在上传，原始完整包已可下载。
+**首次安装推荐 [下载轻量版（约 1.2 MB）](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/download/original-zip/ai-detail-page-yaya-lite.zip)。** 轻量版包含完整工作流、审核清单和字体预览，参考图拆解、板块规划和文案可以直接开始。
 
-**配套字体是可选的。** 这 18 个字体文件是我自己整理的一些可商用字体，随包附有 OFL 许可文本，主要用于标题和正文排版，以及打开 PSD 时还原原稿字形。
+**[下载配套字体包（约 112 MB，可选）](https://github.com/ignorantsqu/ai-detail-page-yaya/releases/download/original-zip/ai-detail-page-yaya-fonts.zip)。** 这 18 个字体文件是我自己整理的一些可商用字体，随包附有 OFL 许可文本，主要用于标题和正文排版，以及打开 PSD 时还原原稿字形。
 
 **有常用字体的话，建议直接用自己的。** 排版时把实际要用的 `.otf` 或 `.ttf` 文件随任务上传给 Skill，并注明各自用于标题还是正文。按字体的具体许可确认商用、嵌入和再分发范围。只在本次项目中使用时，按需提供所用字体即可。
 
